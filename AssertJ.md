@@ -2,7 +2,7 @@
 - 메서드 체이닝을 통해 직관적인 테스트 흐름을 작성할 수  있는 오픈소스 라이브러리
 
 ## Use
-```
+```java
 import static org.assertj.core.api.Assertions.assertThat; 
 ...
 assertThat(result).isEqualTo(member1);
@@ -13,7 +13,7 @@ assertThat(result).isEqualTo(member1);
 ⇢ URL : https://steady-coding.tistory.com/351 
 
 Q. 체이닝이 걸려 있으면 어떻게 할까? 즉 여러개 검증하고 싶을 땐 블로그에서 참조한 유즈케이스에서 확인해 볼 수 있다. 
-```
+```java
 @Data
 public class User {
   private String name;

@@ -4,8 +4,16 @@
 
 ![react](https://img.shields.io/badge/-green?style=social&logo=spring) Spring 공부하면서 정리한 내용들
 
+필수 내용
+- [Spring 과 Bean의 관계](https://github.com/lllilllilllilili/self-study/wiki/Spring-%EA%B3%BC-Bean-%EA%B4%80%EA%B3%84)
+
 Library
 - [AssertJ](https://github.com/lllilllilllilili/self-study/wiki/AssertJ)
 
 Annotation
 - [JUnit 기본 어노테이션](https://github.com/lllilllilllilili/self-study/wiki/@AfterEach) 
+- [AfterEach](https://github.com/lllilllilllilili/self-study/wiki/@AfterEach)
+
+Tip
+- [꿀팁모음](https://github.com/lllilllilllilili/self-study/wiki/%EA%BF%80%ED%8C%81)
+- [코드짜기전략](https://github.com/lllilllilllilili/self-study/wiki/%EC%BD%94%EB%93%9C-%EC%A7%9C%EA%B8%B0-%EC%A0%84%EB%9E%B5)

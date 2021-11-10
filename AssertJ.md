@@ -52,8 +52,8 @@ assertThat(users)
 ⇢ URL : https://umanking.github.io/2021/06/26/assertj-iteration/
 
 ## assertThrows
-assertThrows 메소드는 첫번째 인자로 발생할 예외 클래스의 Class 타입을 받습니다. executable을 실행하여 예외가 발생할 경우 `classType과 발생된 Exception이 같은타입인지 체크`합니다. 사실 같은 타입보다는 상속관계도 포함됩니다.
-아래 코드에서는 이미 member2와 같은 객체인 member1이 담겨져 있기 때문에 `IllegalStateException.class` 가 발생되는데 다시 IllegalStateException 객체에 담고 있습니다. 
+assertThrows 메소드는 첫번째 인자로 발생할 예외 클래스의 Class 타입을 받는다. executable을 실행하여 예외가 발생할 경우 `classType과 발생된 Exception이 같은타입인지 체크`합니다. 사실 같은 타입보다는 상속관계도 포함된다.
+아래 코드에서는 이미 member2와 같은 객체인 member1이 담겨져 있기 때문에 `IllegalStateException.class` 가 발생되는데 다시 IllegalStateException 객체에 담고 있다.
 ```
 IllegalStateException e = assertThrows(IllegalStateException.class, () -> memberService.join(member2));
 ```

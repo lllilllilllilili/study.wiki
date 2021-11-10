@@ -11,3 +11,7 @@ Bean으로 등록해서 쓰자.
 
 Spring이 올라올 때 Spring과 관련된 Annotaion이 있으면 Spring Container에 등록을 해두게 된다. @Autowired는 연결관계를 표현한다. Component 걸려 있는것을 DI로 주입해서 서로 연결관계에 있는것끼리 호출하여 편리하게 사용할 수 있게 됩니다 ~_~ 
 
+Java Code로 Bean 짜는 방법도 있다
+
+@Component 가 적용되는 범위는 어디까지인가?
+SpringApplication.java 파일이 존재할텐데 이 패키지를 포함하고 있는것은 전부 스캔해서 Spring Container에 모두 등록해준다. 설정해주면 가능하지만, 기본적으로 Component-Scan의 범위는 해당되지 않는다. 또, 스프링은 스프링 컨테이너에 스프링 빈을 등록할 때 싱글톤으로 등록한다. 

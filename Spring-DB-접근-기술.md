@@ -1,1 +1,15 @@
-디비다 예이~
+## JDBC Connection
+- 아래와 같이 Connection을 유지하는것이 좋다. 이유는 여러가진데, 트랜잭션이 걸리게 되면 한방향에서 연결지점이 생겨야 하는데 여러 지점에서 연결지점이 생기면 Error 가 뜰 수도있다. 
+```java
+private Connection getConnection() {
+
+        return DataSourceUtils.getConnection(dataSource);
+    }
+```
+
+물론 열었으면 마찬가지로 닫아야 한다. 아래와 같이 닫는다.
+```java
+private void close(Connection conn) throws SQLException {
+        DataSourceUtils.releaseConnection(conn, dataSource);
+    }
+```

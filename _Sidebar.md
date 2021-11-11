@@ -17,3 +17,6 @@ Annotation
 Tip
 - [꿀팁모음](https://github.com/lllilllilllilili/self-study/wiki/%EA%BF%80%ED%8C%81)
 - [코드짜기전략](https://github.com/lllilllilllilili/self-study/wiki/%EC%BD%94%EB%93%9C-%EC%A7%9C%EA%B8%B0-%EC%A0%84%EB%9E%B5)
+
+이슈모음 
+- [이슈모음](https://github.com/lllilllilllilili/self-study/wiki/%EC%9D%B4%EC%8A%88%EB%AA%A8%EC%9D%8C)

@@ -24,4 +24,4 @@ Tip
 
 ![algorithm](https://img.shields.io/badge/-yellow?style=social&logo=react) 알고리즘 풀면서 느꼈던 투덜투덜 (*리액트 이모지가 그나마 알고리즘 스러워..)
 
-![cloud](https://img.shields.io/badge/-yellow?style=blue&logo=gcp) Cloud Data & DevOps
+![cloud](https://img.shields.io/badge/-yellow?style=blue&logo=aws) Cloud Data & DevOps

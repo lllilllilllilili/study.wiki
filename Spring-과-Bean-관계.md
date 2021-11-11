@@ -75,3 +75,5 @@ setter는 나중에 호출되서 DI 된다.
 이런 장점 때문에 실제 Application 코드는 수정할 필요없다.! `과제3(MemberRepository를 JDBC Repository로 변경)` 했던 내용은 개방-폐쇄 법칙(OCP) - 확장에는 열려있고 수정에는 닫혀있다. 라는것이 여기에 해당되는 말이다. 객체지향에서 다형성을 잘 활용하게 되면 기능을 변경하더라도 애플리케이션 전체를 수정하지 않아도 실제 기능 동작에 문제가 없다. ⭐️⭐️⭐️ 
 
 또 여기서, DI를 활용한 스프링 설정 파일에서 기존 코드 변경 없이 기능을 잘 작동하도록 도와준다. 
+
+<img src="https://github.com/lllilllilllilili/self-study/blob/master/Utils/Image/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202021-11-11%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%205.35.14.png" width="400" height="400"/>

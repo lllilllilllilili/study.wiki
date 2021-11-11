@@ -1,8 +1,8 @@
 ## H2의 경우
 ```java
-chmod 755 h2.sh
-./h2.sh
-home/[user-name]/test.mv.db 확인<<
+$ chmod 755 h2.sh
+$ ./h2.sh
+$ home/[user-name]/test.mv.db 확인<<
 ```
 
 ## JDBC Connection

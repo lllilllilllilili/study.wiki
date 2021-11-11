@@ -1,3 +1,10 @@
+## H2의 경우
+```java
+chmod 755 h2.sh
+./h2.sh
+home/[user-name]/test.mv.db 확인<<
+```
+
 ## JDBC Connection
 - 아래와 같이 Connection을 유지하는것이 좋다. 이유는 여러가진데, 트랜잭션이 걸리게 되면 한방향에서 연결지점이 생겨야 하는데 여러 지점에서 연결지점이 생기면 Error 가 뜰 수도있다. 
 ```java

@@ -2,7 +2,7 @@
 (내가 이해하고 상대방도 이해하고 퀘스천 하나씩 달기)
 
 
-![react](https://img.shields.io/badge/-green?style=social&logo=spring) Spring 공부하면서 정리한 내용들
+![spring](https://img.shields.io/badge/-green?style=social&logo=spring) Spring 공부하면서 정리한 내용들
 
 필수 내용
 - [Spring 과 Bean의 관계](https://github.com/lllilllilllilili/self-study/wiki/Spring-%EA%B3%BC-Bean-%EA%B4%80%EA%B3%84)
@@ -20,3 +20,5 @@ Tip
 
 이슈모음 
 - [이슈모음](https://github.com/lllilllilllilili/self-study/wiki/%EC%9D%B4%EC%8A%88%EB%AA%A8%EC%9D%8C)
+
+![algorithm](https://img.shields.io/badge/-yellow?style=social&logo=react) 알고리즘 풀면서 느꼈던 투덜투덜 (*리액트 이모지가 그나마 알고리즘 스러워..)

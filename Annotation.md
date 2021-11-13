@@ -16,7 +16,7 @@
 
 ## @Transactional
 - @Transactional을 메소드, 클래스, 인터페이스 위에 추가하여 사용하는 방식이 일반적이다. 이 방식을 선언적 트랜잭션이라 부르며, 적용된 범위에서는 트랜잭션 기능이 포함된 프록시 객체가 생성되어 자동으로 commit 혹은 rollback을 진행
--- Feature
+- Feature
 - isolation : 트랜잭션에서 일관성없는 데이터 허용 수준을 설정 
 - propagation : 트랜잭션 동작 도중 다른 트랜잭션을 호출할 때, 어떻게 할 것인지 지정하는 옵션
 - noRollbackFor : 특정 예외 발생 시 rollback하지 않는다.

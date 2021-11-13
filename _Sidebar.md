@@ -9,7 +9,7 @@
 
 기본 내용
 - [AssertJ](https://github.com/lllilllilllilili/self-study/wiki/AssertJ)
-- [어노테이션](https://github.com/lllilllilllilili/self-study/wiki/@AfterEach) 
+- [Annotation](https://github.com/lllilllilllilili/self-study/wiki/@AfterEach) 
 - [AfterEach](https://github.com/lllilllilllilili/self-study/wiki/@AfterEach)
 
 DB 연결 기술

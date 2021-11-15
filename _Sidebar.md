@@ -6,7 +6,7 @@
 
 필수 내용
 - [Spring 과 Bean의 관계](https://github.com/lllilllilllilili/self-study/wiki/Spring-%EA%B3%BC-Bean-%EA%B4%80%EA%B3%84)
-
+- [JPA]()
 기본 내용
 - [AssertJ](https://github.com/lllilllilllilili/self-study/wiki/AssertJ)
 - [Annotation](https://github.com/lllilllilllilili/self-study/wiki/@AfterEach) 

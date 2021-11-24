@@ -6,7 +6,7 @@
 - ![spring-basic-springboot](https://img.shields.io/badge/-green?style=social&logo=spring) 스프링-입문-스프링부트
 
 - [Spring 과 Bean의 관계](https://github.com/lllilllilllilili/self-study/wiki/Spring-%EA%B3%BC-Bean-%EA%B4%80%EA%B3%84)
-- [JPA]()
+- [JPA](https://github.com/lllilllilllilili/self-study/wiki/JPA)
 - [AssertJ](https://github.com/lllilllilllilili/self-study/wiki/AssertJ)
 - [Annotation](https://github.com/lllilllilllilili/self-study/wiki/@AfterEach) 
 - [AfterEach](https://github.com/lllilllilllilili/self-study/wiki/@AfterEach)

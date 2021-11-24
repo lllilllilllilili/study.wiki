@@ -8,7 +8,7 @@ private final MemberService memberService = new MemberService(); //이렇게 쓰
 
 Bean으로 등록해서 쓰자. 문제가 뭐였냐면, 앞에서 보면 실제 Repository 코드와 Test에서 작성된 코드가 각각 새로운 객체로 쓰고 있었는데 하나로 쓰자!! new ~~~ 이런식 
 
-가장 먼저 하는것은 @AutoWired 를 사용한다. 그러면 Spring Container 에서 들고와서 사용한다. 그렇게 만들어주기 위해서는 Spring이 알아먹게끔 유도해야 한다. 표시를 해둬야 한다. @Service 를 달아준다. or @Repository (목적에 맞게 달아준다.)
+가장 먼저 하는것은 `@AutoWired` 를 사용한다. 그러면 Spring Container 에서 들고와서 사용한다. 그렇게 만들어주기 위해서는 Spring이 알아먹게끔 유도해야 한다. 표시를 해둬야 한다. @Service 를 달아준다. or @Repository (목적에 맞게 달아준다.)
 
 정리해보면 Spring이 Controller든 Service든 생성할 때 해당 클래스를 컨테이너에 등록하면서 생성자를 호출하는데 @Autowired가 존재하면 필요한 객체를 Spring Container에 찾아서 넣어주게 됩니다. 찾아주는건 `Component-Scan` 이라고 한다. 넣어주는건 DI 라고 한다. 
 

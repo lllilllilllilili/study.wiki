@@ -12,7 +12,6 @@
 - [JPA](https://github.com/lllilllilllilili/self-study/wiki/JPA)
 - [AOP](https://github.com/lllilllilllilili/self-study/wiki/AOP)
 - [꿀팁모음](https://github.com/lllilllilllilili/self-study/wiki/%EA%BF%80%ED%8C%81(%EB%8B%A8%EC%B6%95%ED%82%A4%EB%93%B1..-%EA%B2%80%EC%83%89%ED%95%98%EB%A9%B4-%EB%8B%A4%EB%82%98%EC%99%80))
-- [코드짜기전략](https://github.com/lllilllilllilili/self-study/wiki/%EC%BD%94%EB%93%9C-%EC%A7%9C%EA%B8%B0-%EC%A0%84%EB%9E%B5)
 - [이슈모음](https://github.com/lllilllilllilili/self-study/wiki/%EC%9D%B4%EC%8A%88%EB%AA%A8%EC%9D%8C)
 
 ![algorithm](https://img.shields.io/badge/-yellow?style=social&logo=react) 알고리즘 풀면서 느꼈던 투덜투덜 

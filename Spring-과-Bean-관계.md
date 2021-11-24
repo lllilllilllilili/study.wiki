@@ -19,7 +19,7 @@ Spring이 올라올 때 Spring과 관련된 Annotaion이 있으면 Spring Contai
 @Component 가 적용되는 범위는 어디까지인가?
 SpringApplication.java 파일이 존재할텐데 이 패키지를 포함하고 있는것은 전부 스캔해서 Spring Container에 모두 등록해준다. 설정해주면 가능하지만, 기본적으로 Component-Scan의 범위는 해당되지 않는다. 또, 스프링은 스프링 컨테이너에 스프링 빈을 등록할 때 싱글톤으로 등록한다. Spring Bean으로 등록하고 Autowired 처리 한다. 
 
-
+스프링은 스프링 컨테이너에 스프링 빈을 등록할 때, 기본으로 싱글톤으로 등록한다(유일하게 하나만 등록해서 공유한다) 따라서 같은 스프링 빈이면 모두 같은 인스턴스다. 설정으로 싱글톤이 아니게 설정할 수 있지만, 특별한 경우를 제외하면 대부분 싱글톤을 사용한다.
 
 Java Code로 Bean 짜는 방법도 있다
 SpringConfig 파일을 생성해서 @Bean을 등록해서 만들 수 있다. 

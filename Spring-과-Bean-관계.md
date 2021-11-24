@@ -62,7 +62,7 @@ DI에도 생성자 주입, setter 주입, 필드 주입이 존재합니다. spri
 
 그리고 정형화 된 거면 모르겠지만 (정형화 된경우 컨트롤러, 서비스, 레포지토리 사용) 그렇지 않으면 상황에 따라 구현 클래스를 변경해야 하며 설정을 통해 스프링 빈으로 등록하게 된다.
 ```java
-//생성자 주입 
+//생성자 주입, 생성하는 시점에 쓰고 더 이상 변경이 이루어지지 않도록 한다. 
 @Autowired
 public MemberService(MemberRepository memberRepository) {
         //di

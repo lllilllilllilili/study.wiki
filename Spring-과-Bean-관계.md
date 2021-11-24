@@ -117,3 +117,21 @@ test 코드 작성 시 하기와 같이 예상 예외 코드가 발생되어야 
 ```java
 assertThrows(IllegalSpringException.class, ()-> memberService.join(member2)); 
 ```
+
+//
+
+같은 인스턴스를 쓰도록 바꿀려면 `Constructor`를 이용해서 바꾸면 된다. 외부에서 넣어주도록 바꾼다. 
+서비스 레이어에서 new 객체로 생성된것과 test코드에서 생성한 Repository를 서로 연결하기 위해서는 DI 방법을 사용한다. 
+1) before
+```java
+MemberService memberService = new MemberService();
+MemoryMemberRepository memberRepository = new MemoryMemberRepository();
+```
+2) after
+```java
+@BeforeEach
+public void beforeEach(){
+   memberRepository = new MemoryMemberRepository();
+   memberService = new MemberService(memberRepository); //di 
+}
+```

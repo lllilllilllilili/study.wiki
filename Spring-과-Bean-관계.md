@@ -4,6 +4,10 @@ spring-boot-start를 통해서 spring-boot / spring core / logging 다 땡겨진
 
 @ResponseBody가 있으면 HttpMessageConverter가 메시지면 StringConverter 를 이용해서 보내주고 그렇지 않으면 객체인 경우 JsonConverter를 이용해서 JSON 객체형태로 내보낸다. 
 
+//
+
+TDD : 테스트 주도 코드, 테스트 부터 만들고 실제 코드를 검증한다. 
+
 Spring Container가 Bean을 관리하는것 까지는 이해가 되는데 어떻게 관리하고 있을까? 어디에 명시를 해두고 있는것일까? 
 
 ```java

@@ -12,6 +12,10 @@ TDD : 테스트 주도 코드, 테스트 부터 만들고 실제 코드를 검�
 
 값을 포함하는 데이터에 NULL이 출력될거 같으면 Optional로 감싸서 보여준다. 
 
+//
+
+cmd + shift + t = 테스트 코드 작성 JUnit5 로 테스트 코드를 작성할 수 있다. 
+
 ```java
 Optional<Member> result = memberRepository.findByName(member.getName());
 result.ifPresent(m -> {

@@ -15,6 +15,6 @@
 - [코드짜기전략](https://github.com/lllilllilllilili/self-study/wiki/%EC%BD%94%EB%93%9C-%EC%A7%9C%EA%B8%B0-%EC%A0%84%EB%9E%B5)
 - [이슈모음](https://github.com/lllilllilllilili/self-study/wiki/%EC%9D%B4%EC%8A%88%EB%AA%A8%EC%9D%8C)
 
-![algorithm](https://img.shields.io/badge/-yellow?style=social&logo=react) 알고리즘 풀면서 느꼈던 투덜투덜 (*리액트 이모지가 그나마 알고리즘 스러워..)
+![algorithm](https://img.shields.io/badge/-yellow?style=social&logo=react) 알고리즘 풀면서 느꼈던 투덜투덜 
 
 ![cloud](https://img.shields.io/badge/-white?style=blue&logo=Amazon) Cloud Data & DevOps

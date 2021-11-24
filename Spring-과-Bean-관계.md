@@ -22,7 +22,7 @@ assertThat - 가독성, Failure Message, Type 안정성, Custom Matchers 같은 
 
 // 
 
-Test 코드는 예외 코드가 더 중요하다.
+Test 코드는 예외 코드가 더 중요하다. fail() 쓰면 테스트 예외가 발생해야 한다.
 
 ```java
 Optional<Member> result = memberRepository.findByName(member.getName());

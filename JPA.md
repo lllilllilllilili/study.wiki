@@ -44,3 +44,12 @@ private final EntityManager em;
 ```
 
 조회, 업데이트, 딜리트는 굳이 안짜도 된다. 자동으로 된다. jpasql 이런것도 있다. JPA를 불러다 쓰는 Service 레이어에서 @Transactional 이 필요하다. JPA는 모든 데이터 변경이 트랜잭션 안에서 실행되어야 함 
+
+Hibernate 구현체가 사용됨 아래 예처럼
+```java
+Hibernate: select member0_.id as id1_0_, member0_.name as name2_0_ from member member0_ where member0_.name=?
+memberRepository
+Hibernate: insert into member (id, name) values (null, ?)
+```
+
+특히, test 코드에서 @Transactional 쓰고 @Commit 같이 쓰면 해당 데이터가 인입되어 저장되는것 까지 확인할 수 있다. 

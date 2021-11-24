@@ -8,6 +8,17 @@ spring-boot-start를 통해서 spring-boot / spring core / logging 다 땡겨진
 
 TDD : 테스트 주도 코드, 테스트 부터 만들고 실제 코드를 검증한다. 
 
+// 
+
+값을 포함하는 데이터에 NULL이 출력될거 같으면 Optional로 감싸서 보여준다. 
+
+```java
+Optional<Member> result = memberRepository.findByName(member.getName());
+result.ifPresent(m -> {
+   throw new IllegalStateException("이미 존재하는 회원입니다."); 
+}); //이런식으로 ifnull이 아니라 ifPresent로 보여준다. 
+```
+
 Spring Container가 Bean을 관리하는것 까지는 이해가 되는데 어떻게 관리하고 있을까? 어디에 명시를 해두고 있는것일까? 
 
 ```java

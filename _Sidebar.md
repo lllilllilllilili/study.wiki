@@ -3,24 +3,16 @@
 
 
 ![spring](https://img.shields.io/badge/-green?style=social&logo=spring) Spring 공부하면서 정리한 내용들
+- ![spring-basic-springboot](https://img.shields.io/badge/-green?style=social&logo=spring) 스프링-입문-스프링부트
 
-필수 내용
 - [Spring 과 Bean의 관계](https://github.com/lllilllilllilili/self-study/wiki/Spring-%EA%B3%BC-Bean-%EA%B4%80%EA%B3%84)
 - [JPA]()
-
-기본 내용
 - [AssertJ](https://github.com/lllilllilllilili/self-study/wiki/AssertJ)
 - [Annotation](https://github.com/lllilllilllilili/self-study/wiki/@AfterEach) 
 - [AfterEach](https://github.com/lllilllilllilili/self-study/wiki/@AfterEach)
-
-DB 연결 기술
 - [DB 연결](https://github.com/lllilllilllilili/self-study/wiki/Spring-DB-%EC%A0%91%EA%B7%BC-%EA%B8%B0%EC%88%A0)
-
-Tip
 - [꿀팁모음](https://github.com/lllilllilllilili/self-study/wiki/%EA%BF%80%ED%8C%81(%EB%8B%A8%EC%B6%95%ED%82%A4%EB%93%B1..-%EA%B2%80%EC%83%89%ED%95%98%EB%A9%B4-%EB%8B%A4%EB%82%98%EC%99%80))
 - [코드짜기전략](https://github.com/lllilllilllilili/self-study/wiki/%EC%BD%94%EB%93%9C-%EC%A7%9C%EA%B8%B0-%EC%A0%84%EB%9E%B5)
-
-이슈모음 
 - [이슈모음](https://github.com/lllilllilllilili/self-study/wiki/%EC%9D%B4%EC%8A%88%EB%AA%A8%EC%9D%8C)
 
 ![algorithm](https://img.shields.io/badge/-yellow?style=social&logo=react) 알고리즘 풀면서 느꼈던 투덜투덜 (*리액트 이모지가 그나마 알고리즘 스러워..)

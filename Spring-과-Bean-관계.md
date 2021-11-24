@@ -70,7 +70,7 @@ public MemberService(MemberRepository memberRepository) {
     }
 
 //필드 주입
-@Autowired private MemberService memberService; ⇢ 필드주입은 잘 사용하지 않는데, WHY???
+@Autowired private MemberService memberService; ⇢ 필드주입은 잘 사용하지 않는데, WHY??? -> 기본 구성을 쉽게 바꿀 수 없기 떄문에
 
 //setter 주입
 setter는 나중에 호출되서 DI 된다. 

@@ -23,6 +23,7 @@ SpringApplication.java 파일이 존재할텐데 이 패키지를 포함하고 �
 
 Java Code로 Bean 짜는 방법도 있다
 SpringConfig 파일을 생성해서 @Bean을 등록해서 만들 수 있다. 
+
 ![](https://github.com/lllilllilllilili/self-study/blob/master/Utils/Image/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202021-11-25%20%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB%201.09.48.png)
 ```java
 @Configuration

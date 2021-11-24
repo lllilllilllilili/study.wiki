@@ -1,5 +1,7 @@
 spring-boot-start를 통해서 spring-boot / spring core / logging 다 땡겨진다. 
 
+//
+
 Spring Container가 Bean을 관리하는것 까지는 이해가 되는데 어떻게 관리하고 있을까? 어디에 명시를 해두고 있는것일까? 
 
 ```java

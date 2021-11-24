@@ -53,3 +53,11 @@ Hibernate: insert into member (id, name) values (null, ?)
 ```
 
 특히, test 코드에서 @Transactional 쓰고 @Commit 같이 쓰면 해당 데이터가 인입되어 저장되는것 까지 확인할 수 있다. 
+
+생성자가 하나인 경우 @Autowired 있어도 되고 없어도 된다. 
+
+## SpringDataJpa
+SpringDataJpa 관련 인터페이스만 만들어두면, extends JpaRepository 해두면 인터페이스 구현체를 기술을 가지고 만들고 bean에 등록한다. 그리고 SpringConfig(현재 실습 환경) 에서 @bean으로 등록하면 된다. 
+
+JPA Repository는 공통이 될 수 있지만 각 객체별 속성 네임은 공통으로 사용할 수 없다. e.g) name 등
+그래서, `Spring JPA에서는 JPQL = select m from Member m where m.name = ?` 이런식으로 쿼리를 작성한다. 

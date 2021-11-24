@@ -20,6 +20,10 @@ cmd + shift + t = 테스트 코드 작성 JUnit5 로 테스트 코드를 작성�
 
 assertThat - 가독성, Failure Message, Type 안정성, Custom Matchers 같은 기능을 제공한다. 
 
+// 
+
+Test 코드는 예외 코드가 더 중요하다.
+
 ```java
 Optional<Member> result = memberRepository.findByName(member.getName());
 result.ifPresent(m -> {

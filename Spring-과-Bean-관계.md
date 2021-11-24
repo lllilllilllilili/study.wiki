@@ -22,13 +22,20 @@ assertThat - 가독성, Failure Message, Type 안정성, Custom Matchers 같은 
 
 // 
 
-Test 코드는 예외 코드가 더 중요하다. fail() 쓰면 테스트 예외가 발생해야 한다.
-
+Test 코드는 예외 코드가 더 중요하다. fail() 쓰면 테스트 예외가 발생해야 한다. 
 ```java
 Optional<Member> result = memberRepository.findByName(member.getName());
 result.ifPresent(m -> {
    throw new IllegalStateException("이미 존재하는 회원입니다."); 
 }); //이런식으로 ifnull이 아니라 ifPresent로 보여준다. 
+```
+
+// 
+
+test 코드 작성 시 하기와 같이 예상 예외 코드가 발생되어야 하는데 아래와 같이 쓸 수 있다. 
+(expected)
+```java
+assertThrows(IllegalSpringException.class, ()-> memberService.join(member2)); 
 ```
 
 Spring Container가 Bean을 관리하는것 까지는 이해가 되는데 어떻게 관리하고 있을까? 어디에 명시를 해두고 있는것일까? 

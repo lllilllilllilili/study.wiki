@@ -16,6 +16,10 @@ TDD : 테스트 주도 코드, 테스트 부터 만들고 실제 코드를 검�
 
 cmd + shift + t = 테스트 코드 작성 JUnit5 로 테스트 코드를 작성할 수 있다. test code 짜는 팁, given(주어진 상황에) when(어떨때) then(어떤결과) 보여지는지 
 
+//
+
+assertThat - 가독성, Failure Message, Type 안정성, Custom Matchers 같은 기능을 제공한다. 
+
 ```java
 Optional<Member> result = memberRepository.findByName(member.getName());
 result.ifPresent(m -> {

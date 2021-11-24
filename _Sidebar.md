@@ -8,6 +8,7 @@
 - [Spring 과 Bean의 관계](https://github.com/lllilllilllilili/self-study/wiki/Spring-%EA%B3%BC-Bean-%EA%B4%80%EA%B3%84)
 - [JPA](https://github.com/lllilllilllilili/self-study/wiki/JPA)
 - [AssertJ](https://github.com/lllilllilllilili/self-study/wiki/AssertJ)
+- [AOP](https://github.com/lllilllilllilili/self-study/wiki/AOP)
 - [Annotation](https://github.com/lllilllilllilili/self-study/wiki/@AfterEach) 
 - [AfterEach](https://github.com/lllilllilllilili/self-study/wiki/@AfterEach)
 - [DB 연결](https://github.com/lllilllilllilili/self-study/wiki/Spring-DB-%EC%A0%91%EA%B7%BC-%EA%B8%B0%EC%88%A0)

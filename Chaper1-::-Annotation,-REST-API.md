@@ -63,3 +63,10 @@ ResponseEntity를 이용하면 헤더와 HTTP Status를 조작할 수 있다. �
         return ResponseEntity.badRequest().body(response);
     }
 ```
+
+## 데이터베이스 연결
+데이터베이스 테이블을 자바 내에서 사용하려면 엔티티마다 작업을 해줘야 한다. 그래서 이러한 ORM을 사용하기 위해 DAO(Data Access Object) 클래스를 작성해야 한다. 이렇게 검색, 수정, 삭제 오퍼레이션들을 엔티티마다 작성해줘야 하는데 여간 불편한것이 아니다. 그래서 반복 작업을 줄이기 위해 Hibernate 같은 ORM 프레임워크가 등장했고 나아가 JPA나 스프링 데이터 JPA 같은 도구들이 개발되었다. 
+
+JPA는 스펙이다. 스펙은 JPA의 구현을 이런 기능을 작성해라 의미이고, 이 스펙을 구현하는 구현자를 JPA Provider 라고 한다. 그 JPA Provider 중 대표적인 것이 Hibernate 이다. 
+
+스프링 데이터는 JPA를 추상화 한것이다. 보통의 경우 JpaRepository를 사용한다. 

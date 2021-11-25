@@ -70,3 +70,5 @@ ResponseEntity를 이용하면 헤더와 HTTP Status를 조작할 수 있다. �
 JPA는 스펙이다. 스펙은 JPA의 구현을 이런 기능을 작성해라 의미이고, 이 스펙을 구현하는 구현자를 JPA Provider 라고 한다. 그 JPA Provider 중 대표적인 것이 Hibernate 이다. 
 
 스프링 데이터는 JPA를 추상화 한것이다. 보통의 경우 JpaRepository를 사용한다. 
+
+퍼시스턴스 -> 서비스 -> 컨트롤러 순으로 진행된다. 

@@ -4,7 +4,7 @@
 - Builder 클래스를 따로 개발하지 않고도 Builder 패턴을 사용해 오브젝트를 생성할 수 있다. 
 2. @NoArgsConstructor
 - 매개변수가 없는 생성자를 구현하는것과 같다.
-아래랑 같다. 
+아래와 같다. 
 ```java
 public TodoEntity(){
 
@@ -45,3 +45,21 @@ public TodoEntity(String id, String userId, String title, boolean done){
 코드-온-디맨드
 - 클라이언트는 서버에 코드를 요청할 수 있고 서버가 리턴한 코드를 실행할 수 있다.
 - REST는 아키텍처고 HTTP는 REST 아키텍처를 구현할 때 사용하면 쉬운 프로토콜 이다. 
+
+@GetMapping과 비슷한 어노테이션으로 @PostMapping, @PutMapping, @DeleteMapping 이 있고 각각 HTTP 메서드가 POST, PUT, DELETE 가 있다. (스프링 4.3부터 지원) 이전에는 @RequestMapping(value="/경로", method=RequestMethod.GET) 이런식으로 사용했다. 하나의 어노테이션에 HTTP 메서드를 매개변수로 주는 형태로 컨트롤러 메서드를 연결했다. 
+
+매개변수 넘길때는 @PathVariable로 넘기게 된다. @RequestParam을 이용하면 ?id={id}와 같이 요청 매개변수로 넘어오는 값을 변수로 받을 수 있다. 
+
+@RequestBody를 사용할 때는 보통 반환하고자 하는 리소스가 복잡할 때 단순히 String, int가 아니라 오브젝트처럼 복잡한 자료형을 보내고 싶을 때 사용한다. 
+
+ResponseEntity를 이용하면 헤더와 HTTP Status를 조작할 수 있다. 아래와 같이 쓴다.
+```java
+@GetMapping("/testResponseEntity")
+    public ResponseEntity<?> testControllerResponseEntity(){
+        List<String> list = new ArrayList<>();
+        list.add("Hello World! I'm ResponseEntity. And you got 400!");
+        ResponseDTO<String> response = ResponseDTO.<String>builder().data(list).build();
+        //http status를 400으로 설정
+        return ResponseEntity.badRequest().body(response);
+    }
+```

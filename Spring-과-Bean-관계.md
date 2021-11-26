@@ -77,7 +77,7 @@ setter는 나중에 호출되서 DI 된다.
 
 ```
 
-// 
+---
 
 component가 등록된 곳에서만 @Autowired가 수행된다. 
 
@@ -89,27 +89,27 @@ component가 등록된 곳에서만 @Autowired가 수행된다.
 
 <img src="https://github.com/lllilllilllilili/self-study/blob/master/Utils/Image/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202021-11-11%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%205.35.14.png" width="400" height="400"/>
 
-//
+---
 
 @ResponseBody가 있으면 HttpMessageConverter가 메시지면 StringConverter 를 이용해서 보내주고 그렇지 않으면 객체인 경우 JsonConverter를 이용해서 JSON 객체형태로 내보낸다. 
 
-//
+---
 
 TDD : 테스트 주도 코드, 테스트 부터 만들고 실제 코드를 검증한다. 
 
-// 
+---
 
 값을 포함하는 데이터에 NULL이 출력될거 같으면 Optional로 감싸서 보여준다. 
 
-//
+---
 
 cmd + shift + t = 테스트 코드 작성 JUnit5 로 테스트 코드를 작성할 수 있다. test code 짜는 팁, given(주어진 상황에) when(어떨때) then(어떤결과) 보여지는지 
 
-//
+---
 
 assertThat - 가독성, Failure Message, Type 안정성, Custom Matchers 같은 기능을 제공한다. 
 
-// 
+---
 
 Test 코드는 예외 코드가 더 중요하다. fail() 쓰면 테스트 예외가 발생해야 한다. 
 ```java
@@ -119,7 +119,7 @@ result.ifPresent(m -> {
 }); //이런식으로 ifnull이 아니라 ifPresent로 보여준다. 
 ```
 
-// 
+---
 
 test 코드 작성 시 하기와 같이 예상 예외 코드가 발생되어야 하는데 아래와 같이 쓸 수 있다. 
 (expected)
@@ -127,7 +127,7 @@ test 코드 작성 시 하기와 같이 예상 예외 코드가 발생되어야 
 assertThrows(IllegalSpringException.class, ()-> memberService.join(member2)); 
 ```
 
-//
+---
 
 같은 인스턴스를 쓰도록 바꿀려면 `Constructor`를 이용해서 바꾸면 된다. 외부에서 넣어주도록 바꾼다. 
 서비스 레이어에서 new 객체로 생성된것과 test코드에서 생성한 Repository를 서로 연결하기 위해서는 DI 방법을 사용한다. 

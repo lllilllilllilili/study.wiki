@@ -16,6 +16,8 @@
 
 ![spring](https://img.shields.io/badge/-green?style=social&logo=spring) React.js, 스프링 부트, AWS로 배우는 웹 개발 101
 
+![spring](https://img.shields.io/badge/-green?style=social&logo=spring) 모든 개발자를 위한 HTTP 웹 기본 지식
+
 
 ![algorithm](https://img.shields.io/badge/-yellow?style=social&logo=react) 알고리즘 풀면서 느꼈던 투덜투덜 
 

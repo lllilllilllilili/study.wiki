@@ -242,3 +242,4 @@ Etag의 등장
 or
 - must-revalidate면 503 gateway timeout이 되도록 http 스펙에 적혀있다. 잔고 서버 같은 경우를 예로 들 수 있다. (옛날 잔고를 보여줄 순 없는거니까)
 반드시 must-revalidate로 해야한다. 
+- RFC7230~7235 (HTTP 스펙)

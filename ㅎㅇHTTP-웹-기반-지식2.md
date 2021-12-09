@@ -243,3 +243,5 @@ or
 - must-revalidate면 503 gateway timeout이 되도록 http 스펙에 적혀있다. 잔고 서버 같은 경우를 예로 들 수 있다. (옛날 잔고를 보여줄 순 없는거니까)
 반드시 must-revalidate로 해야한다. 
 - RFC7230~7235 (HTTP 스펙)
+- HTTP 동작하기 위해서 이거 기반으로 프레임워크 올라가고 기능을 말할 수 있다. 
+- 

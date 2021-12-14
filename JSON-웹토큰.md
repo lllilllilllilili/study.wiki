@@ -1,0 +1,56 @@
+>> --
+- JSON 객체로 안전하게 전송하기 위해 사용
+- 서명된 토큰에 중점을 둔다. 
+- 서명된 토큰에 클레임(요구사항) 무결성을 확인
+- xxxx.yyyy.zzzz 구조로 이루어진다.  (payloader) 헤더. 유효탑재량.서명 
+- 헤더 / 알고,타입 이 들어가있다. 
+- JSON Base64Url 로 인코딩되어 있다. 
+- 유효탑재량 / 발행자, 만료시간, 주제, 개인클레임(유저아이디 같은것을 넣을것이다.정보들을 담을 수 있다. 페이로드 부분
+- 서버가 header, payload, signiture를 만든다. header > hs256으로 서명 / payload > username : ssar / signiture > 서버만 알고있는 키값 + header + payload 를 hs256으로 암호화 한다. 
+- header,payload, signiture JWT 웹 토큰 확인하는것이 중요하다. 
+- base64로 각각 (header, payload, signiture) 인코딩해서 클라이언트에게 돌려준다. / 데이터의 무결성을 보장하기 위해서 base64를 사용한다. 디코딩해서 볼려고 
+- `내 개인정보좀 줘 (JWT) 서버가 받아서 JWT가 신뢰할 수 있는 토큰인지 검증하는데, header + payload + signiture 알고있다. JWT 유효한지 확인하는 작업을 한다. `header랑 payload랑 secret key를 가지고 HMACSHA 256으로 암호화해서` (이걸해주는 라이브러리가 존재) 이 값이 클라이언트에서 요청한것과 같으면 이전에 온 얘가 맞아 인증할 수 있다. payload에서 데이터를 꺼내와서 전달해준다. header+payload+secret key를 조합해서 서명부분을 검증하는것이라고 생각하면 된다.` 
+- `hs256을 쓰지 않고 RSA를 쓰게 되면 공개키, 개인키를 사용할 텐데 서버가 header + payload된것을 개인키로 서명하고 JWT를 발급한 후 이후 검증할 때는 공개키로 확인해보면된다. secret key가 필요하지 않음`
+- 각 서버별 secret key만 알고있으면 됩니다. 
+- BASE64(헤더).BASE64(페이로드).BASE(HS256암호화(lowSig)) = JWT 토큰
+- 이걸 만들어주는 HS256암호화를 도와주는 maven에 디펜던시를 추가해준다. 
+- @GeneratedValue를 identity로 두면 mysql시 auto-increment가 된다. 
+- SecurityConfig에 인증할 경로를 지정할 수 있다. + hasRole를 지정할 수 있다. 
+- 기본은 formLogin을 disable / httpBasic도 disable / session 생성 시 stateless하게 
+- cors설정을 하고 - CorsConfig  / @CrossOrigin(인증x), cors 정책안써 모든 요청 허용, 인증(O) 시큐리티 필터에 등록 인증(O)
+- httpBasic 
+- 쿠키는 동일 도메인에서만 요청이 오면 발동을 한다. 
+- 쿠키 방식 동일 출처 정책, 다른 도메인 요청 풀어주면 자바스크립트 장난 보안에 취약
+- 서버가 많을 수록 확장성이 떨어진다. 
+- headers > Authorization : id,pw 로 요청을 하면 http basic 방식이다. 쿠키를 만들필요없이 매번 요청을 하게 된다. 
+- 확장성은 좋지만 id,pw 암호화가 안되서 중간에 노출이 될 수 있다.
+- https 써야 한다. id, pw 암호화 되서 날라간다. 
+- authorization 에 토큰을 넣는방식 토큰을 넣고 요청하는 방식 bearer 방식
+- basic은 id,pw 를 넣고 요청하는 방식이다. token 을 들고 다니는 방식 token 은 유효시간이 있어서 JWT 토큰을 만들어서 방식
+- SecurityConfig 이전에 필터를 실행시킬 수 있는데 addFilterBefore에 클래스 타입으로 SecurityContextPersistenceFilter를 등록해주면 된다. 
+>> -- 
+- header에 Authorization에 value값으로 토큰을 가지고 온다. 
+- 토큰 검증(RSA, HS256)
+- SecurityConfig에 formLogin().disable()했기 때문에 /login로 이동이 안됨 그래서 addFilter를 달아준다. 근데 기존에 막혀있으므로 새로 Filter를 생성해서 SecurityConfig추가해준다. AuthenticationManager를 넘겨준다. 로그인 시도시에 실행되는 함수이다. 
+- /login으로 요청이 오면 UsernamePasswordAuthenticationFilter가 낚아 채서 attempAuthentication이 실행된다. 
+- PrincipalDetails에 세션을 담아서 JWT 토큰을 응답한다. 세션에 담는 이유는 권한 관리를 위함이다. 
+- PrincipalDetailsService의 loadUserByUsername()함수가 실행된 후 정상이면 authentication이 리턴됨(=데이터베이스 유저네임과 패스워드가 일치한다.)
+- 값이 존재하면 로그인이 정상적으로 되었음
+- authentication 객체에 session을 저장한다. 리턴의 이유는 권한 관리를 security가 대신 관리해주기때문에 편하게 하기 위함 
+- 굳이 JWT 토큰을 사용하면서 세션을 만들 이유가 없음, 권한 처리 때문에 session을 넣어준다. 
+- attemptAuthentication 실행 후 인증이 정상적으로 되었으면 successfulAuthentication 함수가 실행된다. 
+- JWT 라이브러리를 이용해 라이브러리를 만든다. pom.xml에 디펜던시를 걸어놨기 때문이다. 
+- builder()패턴으로 만든다. 
+- 토큰 만료시간은 짧다. 
+- 서버의 고유 시크릿 키를 기반으로 sign 함수를 이용해 jwtToken을 생성한다.  HMAC512 방식이다. (이걸 많이쓴다.)
+- response.addHeader("Authorization", "Bearer "+jwtToken) 이렇게 응답해야 한다. 사용자한테 응답이 되었으니 이 다음부터 얘로 처리하는 Filter 가 필요하다.
+- 유저네임, 패스워드 로그인 정상 > 서버 쪽 세션 ID 생성 > 클라이언트 쿠키 세션 ID응답 > 요청할 때마다 쿠키값 세션 ID를 항상 들고 서버쪽으로 요청하기 때문에 서버는 세션ID가 유효한지 판단해서 유효하면 인증이 필요한 페이지로 접근하면 된다. 
+- 유저네임, 패스워드 로그인 정상, JWT 토큰 생성 > 클라이언트 쪽으로 JWT 토큰을 응답 > 요청할때마다 JWT 토큰을 가지고 요청 > 서버는 JWT토큰이 유효한지 판단 (필터를 만들어야함)
+- 시큐리티가 filter를 가지고 있는데 그 필터중에 BasicAuthenticationFilter라는 것이 있음
+- 권한이나 인증이 필요한 특정 주소를 요청했을 때 위 필터를 무조건 타게 되어 있다.
+- 권한이나 인증이 필요한 주소가 아니라면 필터를 안타게 됩니다. 
+- securityConfig에 addFilter를 겁니다. 
+- JWT.require(Algorithm.HMAC512("cos")).build().verify(jwtToken).getClaim("username").asString(); > username을 가져온다. 
+- 토큰이 유효하다면 Authentication 객체를 생성해준다. new UsernamePasswordAuthenticationToken(세션 객체, password, 권한) 을 통해서 디비와 비교해온다. Au
+- SecurityContextHolder.getContext() 세션에 authentication > 강제로 시큐리티 세션에 접근하여 Authentication 객체 저장
+- jwt properties 를 만들어서 secret key, expiration_time, token_prefix, header_string 을 설정하는것이 좋다. > 실수를 방지할 수 있다. 직접 값을 대입하는것보다 properties에서 관리하는것이 좋다. 
